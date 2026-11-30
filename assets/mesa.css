@@ -1,0 +1,138 @@
+/* NexoFruta / cuaderno de almacén. No remote assets. */
+.archive>summary{cursor:pointer;padding:1rem 0;font-weight:650}.archive[open]>summary{margin-bottom:.5rem}
+.proposal-from{display:flex;flex-wrap:wrap;gap:.45em;align-items:baseline;color:#173b2c}.proposal-from small{font-size:.85em;color:#43594b}.lot-difference{background:#fff1d7;padding:.55rem .75rem}
+:root {
+  --ink:#173b2c; --paper:#fbf7ed; --sheet:#fffdf6; --mandarin:#f68b39;
+  --muted:#526457; --rule:#c5c6b6; --pale:#eeeee2; --wash:#fce7d2; --error:#863e2d;
+  --gutter:clamp(1rem, 4.5vw, 5rem); --pad:clamp(1rem,2vw,1.65rem);
+  --display:Georgia,"Times New Roman",serif; --tag:ui-monospace,"SFMono-Regular",Consolas,monospace;
+  font:100%/1.5 "Avenir Next","Segoe UI",Arial,sans-serif; color:var(--ink); background:var(--paper);
+  font-variant-numeric:tabular-nums; color-scheme:light;
+}
+*,*::before,*::after {box-sizing:border-box}
+html,body,main,.mast {width:100%; min-width:0; max-width:none; margin:0}
+body {overflow-wrap:anywhere; min-height:100vh}
+button,input,textarea,select {font:inherit}
+a {color:inherit; text-underline-offset:.2em}
+h1,h2,h3,p,dl,dd {margin:0}
+h1,h2,h3 {line-height:1.08; text-wrap:pretty}
+h1,h2 {font-family:var(--display); font-weight:normal; letter-spacing:-.05em}
+h1 {font-size:clamp(2.6rem,6.1vw,6.25rem); line-height:1.02}
+h1 em {font-weight:normal}
+h2 {font-size:clamp(1.7rem,2.7vw,2.65rem)}
+h3 {font-size:clamp(1.12rem,1.4vw,1.4rem); letter-spacing:-.035em; font-weight:650}
+:focus-visible {outline:3px solid #a34a12; outline-offset:3px}
+.skip {position:absolute; top:-9rem; left:.6rem; padding:.75rem; background:var(--sheet); z-index:20}
+.skip:focus {top:.4rem}
+/* Two-tier mobile navigation becomes a single line when space permits. */
+.mast {display:flex; flex-wrap:wrap; align-items:center; gap:0 1rem; padding:0 var(--gutter); background:var(--ink); color:var(--paper)}
+.brand {display:inline-flex; align-items:center; min-height:3.9rem; text-decoration:none; font:600 1.65rem/1 var(--display); letter-spacing:-.075em}
+.brand em {color:#ffd2a5; font-weight:normal}
+.fruit {position:relative; width:1.25rem; height:1.25rem; margin:.18rem .55rem 0 0; border-radius:48% 50% 47% 54%; background:var(--mandarin)}
+.fruit::before {content:""; position:absolute; width:.6rem; height:.34rem; background:#e9e9c2; border-radius:95% 0; left:.6rem; top:-.27rem; transform:rotate(-12deg)}
+.work-nav {order:3; width:100%; display:flex; gap:1.15rem; border-top:1px solid #55705c}
+.work-nav a,.mast-caption,.account>summary {display:inline-flex; min-height:44px; align-items:center; text-decoration:none; font-size:.88rem}
+.work-nav a {border-bottom:3px solid transparent; padding:.15rem .1rem 0}
+.work-nav a[aria-current],.work-nav a:hover {border-color:var(--mandarin)}
+.mast-caption,.account {margin-left:auto}
+.account {position:relative}
+.account>summary {gap:.6rem; cursor:pointer; list-style:none; font-weight:550}
+.account>summary::-webkit-details-marker {display:none}
+.account>summary::after {content:""; width:.45rem; height:.45rem; border:solid currentColor; border-width:0 1.5px 1.5px 0; transform:rotate(45deg); margin-top:-.15rem}
+.account[open]>summary::after {transform:rotate(225deg); margin-top:.3rem}
+.account-body {position:absolute; z-index:4; right:0; top:100%; width:min(17rem,calc(100vw - 3rem)); background:var(--sheet); color:var(--ink); padding:1.15rem; border:1px solid var(--ink); box-shadow:0 .4rem 1rem #173b2c1c}
+.account-body form {margin-top:1rem}
+.account-body .quiet {width:100%}
+.mast :focus-visible {outline-color:var(--mandarin)}
+main {padding:clamp(1.5rem,4.1vw,4.5rem) var(--gutter) 5rem}
+main:focus {outline:0}
+.eyebrow,.ref,.lot-kind,.count,.ticket-foot,.badge,.mast-caption {font:650 .73rem/1.4 var(--tag); text-transform:uppercase; letter-spacing:.075em}
+.eyebrow,.ref {color:var(--muted)}
+.stamp {display:flex; align-items:center; gap:.6rem; margin-bottom:.75rem}
+.stamp::before {content:""; width:1.65rem; height:.65rem; flex:none; background:repeating-linear-gradient(110deg,var(--mandarin) 0 3px,transparent 3px 5px)}
+.lede {margin-top:.8rem; color:var(--muted); max-width:55ch; text-wrap:pretty}
+.page-head {display:flex; flex-direction:column; align-items:flex-start; gap:1.3rem; padding-bottom:clamp(1.7rem,3vw,3rem)}
+button,.button {display:inline-flex; align-items:center; justify-content:center; gap:.6rem; min-height:44px; border:1px solid var(--ink); background:var(--sheet); color:var(--ink); padding:.65rem 1.05rem; border-radius:.3rem; font-family:inherit; font-size:.93rem; font-weight:650; line-height:1.25; text-decoration:none; cursor:pointer}
+button:hover,.button:hover {background:var(--pale)}
+.primary {background:var(--mandarin); border-color:var(--ink); box-shadow:0 2px 0 var(--ink)}
+.primary:hover {background:#ffa55f; transform:translateY(-1px)}
+.primary:active {transform:translateY(1px); box-shadow:none}
+.actions {display:flex; align-items:center; gap:.7rem; flex-wrap:wrap}
+.desk {display:grid; gap:2.4rem; align-items:start}
+.desk>section {min-width:0; scroll-margin-block:1rem}
+.sectionhead {display:flex; align-items:center; gap:.75rem; border-top:2px solid var(--ink); padding:1rem 0}
+.count {padding:.1rem .42rem; min-width:1.6rem; text-align:center; border-radius:2rem; background:var(--pale); color:var(--ink)}
+.deal,.ticket,.empty,.sheet {min-width:0; background:var(--sheet); border:1px solid var(--rule); border-radius:.4rem}
+.deal+.deal,.ticket+.ticket {margin-top:.9rem}
+.ticket-head,.ticket-foot,.deal-title,.decision,.stock {display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:.45rem .8rem}
+.ticket-head {padding:.7rem var(--pad); border-bottom:1px dashed var(--rule)}
+.ticket-content,.deal-content,.empty {padding:var(--pad)}
+.deal-content p,.ticket-content p,.empty p:not(.eyebrow) {color:var(--muted); margin-top:.35rem; font-size:.93rem}
+.badge,.lot-kind {font-size:.68rem; padding:.22rem .5rem; border-radius:.2rem; background:var(--pale)}
+.badge.proposed,.lot-kind.need {background:#fae3c2; color:#69431e}
+.badge.agreed,.lot-kind.offer {background:#dce7d2; color:#234a30}
+.badge.failed {background:#f5ded6; color:var(--error)}
+.deal-title strong,.stock strong {font:600 1.1rem/1.3 var(--tag); letter-spacing:-.055em}
+.deal-title {align-items:baseline}
+.parties {display:flex; flex-wrap:wrap; gap:.7rem 2rem; margin-top:.9rem; font-size:.9rem}
+.parties dt {font:600 .69rem var(--tag); text-transform:uppercase; letter-spacing:.07em; color:var(--muted)}
+.own-ref {font-weight:650}
+.result,.waiting,.decision {border-top:1px solid var(--rule)}
+.result {margin-top:.75rem; padding-top:.7rem}
+.waiting,.decision {padding:.8rem var(--pad); font-size:.9rem}
+.decision {background:#fff1df; border-radius:0 0 .4rem .4rem}
+.decision .eyebrow {color:#67431e}
+.actionable {border-color:#b18758}
+.history {margin:.75rem 0 -.3rem}
+.history summary {cursor:pointer; padding:.65rem 0; min-height:44px; font-size:.88rem; font-weight:600; text-decoration:underline; text-underline-offset:.2em}
+.history ol {padding-left:1.4rem; margin:.15rem 0 .5rem; font-size:.88rem}
+.history time {font:normal .78rem var(--tag); color:var(--muted)}
+.stock {margin-top:1rem; justify-content:flex-start; align-items:baseline; gap:.35rem .65rem}
+.stock span {font-size:.83rem; color:var(--muted)}
+.ticket-foot {border-top:1px dashed var(--rule); padding:.6rem var(--pad); font-size:.68rem; color:var(--muted)}
+.ticket-foot.expired {color:var(--error)}
+.empty {border-style:dashed; background:transparent}
+.empty a,.back,.actions>a:not(.button) {display:inline-flex; align-items:center; min-height:44px; font-size:.93rem; font-weight:600}
+.empty a {margin-top:.45rem}
+/* Input sheets share the same printed header and footer as a lot ticket. */
+.back {margin-bottom:1rem}
+.entry-layout {display:grid; align-items:start; gap:1.6rem}
+.entry-head h1,.gate h1 {font-size:clamp(2.6rem,5.4vw,5.6rem)}
+.sheet {overflow:visible}
+.sheet-head,.fields,.form-foot {padding:var(--pad)}
+.sheet-head {border-bottom:1px dashed var(--rule)}
+.sheet-head h2 {font-size:clamp(1.5rem,2.1vw,2rem)}
+.fields,.field,.stack {display:grid; gap:1.2rem; min-width:0}
+.field,.stack {gap:.38rem}
+.field {align-content:start}
+label {display:block; font-size:.94rem; font-weight:650}
+small,.field small {display:block; font-size:.85rem; font-weight:normal; color:var(--muted)}
+label small {margin-top:.15rem}
+select,input:not([type=hidden]),textarea {width:100%; min-width:0; max-width:100%; min-height:46px; border:1px solid #839386; background:#fffef9; color:var(--ink); border-radius:.25rem; padding:.62rem; font-size:1rem}
+select {text-overflow:ellipsis}
+textarea {resize:vertical}
+[aria-invalid=true] {border-color:var(--error)!important}
+.form-foot {border-top:1px dashed var(--rule)}
+.notice,.error,.errorlist {margin:0 0 1rem; padding:.8rem 1rem; color:var(--ink); background:#e4eedb}
+.error,.notice.error,.errorlist {color:var(--error); background:#f6e3db}
+.errorlist {list-style:none; margin:0; padding:.45rem .7rem; font-size:.88rem}
+.gate {border-block:1px solid var(--ink); padding-block:2rem}
+.gate .button {margin-top:1.5rem}
+@media (min-width:44rem) {
+  .mast {flex-wrap:nowrap; min-height:4.5rem; gap:2.5rem}
+  .work-nav {width:auto; order:0; border:0; align-self:stretch}
+  .page-head {flex-direction:row; align-items:flex-end; justify-content:space-between}
+  .page-head .button {flex:none}
+  .fields:not(.single) {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .field-offer,.field-need,.field-reason,.field-kind {grid-column:1/-1}
+  .fields:has(.field-kind) .field-expires {grid-column:1/-1}
+}
+@media (min-width:54rem) {
+  .desk {grid-template-columns:minmax(0,1.35fr) minmax(0,1fr); gap:clamp(1.5rem,3vw,3.8rem)}
+  .entry-layout {grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr); gap:clamp(2rem,6vw,7rem); padding-top:1rem}
+  .access {grid-template-columns:minmax(0,1fr) minmax(20rem, .8fr)}
+}
+@media (prefers-reduced-motion:no-preference) {
+  .primary,button,.button {transition:background .16s ease, transform .16s ease, box-shadow .16s ease}
+}
+@media (prefers-reduced-motion:reduce) {.primary:hover,.primary:active {transform:none}}

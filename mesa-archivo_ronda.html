@@ -1,0 +1,46 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mesa · Ronda de campaña · NexoFruta</title><link rel="stylesheet" href="assets/mesa.css"><link rel="stylesheet" href="assets/pilot-desk.css"></head><body><header class="mast"><a class="brand" href="archivo-ronda.html">Nexo<em>Fruta</em></a><a href="archivo-ronda.html">← Volver a Ronda de campaña</a></header><main id="desk" data-mode="archivo_ronda" data-start="round" data-role="seller"><div class="desk-head"><div><p class="eyebrow">Ronda de campaña · Piloto público</p><h1>Mesa de operaciones</h1><p>Elige la franja que quieres incluir en la ronda privada.</p></div><label>Perfil de prueba<select id="role"><option value="nexo">Nexo</option><option value="seller">Almacén vendedor</option><option value="buyer">Almacén comprador</option></select></label></div><p class="localnote">Caso ficticio. Los cambios se guardan en esta pestaña; no se envían a nadie.</p><noscript>Activa JavaScript para operar en esta mesa de prueba.</noscript>
+<section id="entry" hidden><h2 id="entry-title"></h2><form id="entry-form"><label id="grade-label">Variedad<select id="grade"><option>Clemenules</option><option>Oronules</option></select></label><label id="slot-label">Franja de recogida<select id="slot"><option>Martes por la mañana</option><option>Jueves por la tarde</option></select></label><label>Cantidad (kg)<input id="amount" type="number" min="1" max="10000" step="1" value="500" required></label><button class="primary">Guardar ficha de ejemplo</button></form></section>
+<div id="board-wrap" hidden>
+<link rel="stylesheet" href="assets/matching.css">
+<script src="assets/matching.js" defer></script>
+<section class="match-board" id="cruces" aria-labelledby="match-heading">
+  <div class="sectionhead"><h2 id="match-heading">Cruce de fichas</h2></div>
+  <p id="match-status" role="status" hidden>Arrastra una oferta a una necesidad o elige las dos con sus botones.</p>
+  <div class="match-route" hidden>
+    <div><small>Origen · oferta <span class="match-sender">/ Envía: NexoFruta</span></small><strong data-origin>Elige una oferta</strong></div>
+    <div><small>Destino · necesidad</small><strong data-destination>Elige una necesidad</strong></div>
+  </div>
+  <div class="match-lanes">
+    <section aria-label="Ofertas vigentes"><h3>Ofertas vigentes</h3>
+      <article class="match-lot" data-offer="1" data-needs="2" data-kg="800" data-owner="1">
+        <header><small>Ficha 1</small><b>800 kg disponibles</b></header>
+<strong data-company>Almacén Azahar</strong>
+<span data-description>Mandarina · Oronules · calibre 2</span>
+
+        <button type="button" class="match-select" aria-label="Seleccionar oferta 1 de Almacén Azahar" aria-pressed="false" hidden><span data-grip aria-hidden="true">⠿</span><span data-action>Arrastrar o seleccionar</span></button>
+      </article>
+    </section>
+    <section aria-label="Necesidades vigentes"><h3>Necesidades vigentes</h3>
+      <article class="match-lot" data-need="2" data-kg="650" data-owner="2">
+        <header><small>Ficha 2</small><b>650 kg disponibles</b></header>
+<strong data-company>Almacén Ribera</strong>
+<span data-description>Mandarina · Clemenules · calibre 2</span>
+
+        <button type="button" class="match-target" aria-label="Revisar necesidad 2 de Almacén Ribera" disabled hidden>Destino de la oferta</button>
+      </article>
+    </section>
+  </div>
+  <dialog class="match-dialog" aria-labelledby="match-title">
+    <form id="match-preview" method="dialog">
+      <input type="hidden" name="offer"><input type="hidden" name="need">
+      <p class="eyebrow">Propuesta sin enviar</p><h3 id="match-title">Revisar el cruce</h3>
+      <dl><dt>Origen · oferta</dt><dd data-review-origin></dd><dt>Destino · necesidad</dt><dd data-review-destination></dd></dl>
+      <label for="match-kg">Cantidad propuesta (kg)</label><input id="match-kg" type="number" name="kg" min="1" step="1" required aria-describedby="match-limit"><small id="match-limit"></small>
+      <p>NexoFruta envía esta propuesta a los dos almacenes. Se reservan los kilos al enviar. Cada empresa deberá aceptar por separado.</p>
+      <div class="actions"><button class="primary" type="submit">Confirmar y enviar propuesta</button><button type="button" data-cancel>Cancelar</button></div>
+    </form>
+  </dialog>
+  
+</section>
+</div>
+<section class="case" aria-labelledby="case-title"><p class="eyebrow" id="who"></p><h2 id="case-title">Operación de prueba</h2><p id="case-text" role="status" aria-live="polite"></p><p id="facts"></p><p id="ident"></p><div id="actions"></div><form id="delivery" hidden><label>Kilos recibidos<input id="received" type="number" min="1" step="1" required></label><button class="primary">Registrar entrega</button></form></section><details class="audit"><summary>Actividad de esta operación</summary><ol id="log"></ol></details><button id="restart" class="quiet">Reiniciar este ejemplo</button></main><script defer src="assets/pilot-desk.js"></script></body></html>
