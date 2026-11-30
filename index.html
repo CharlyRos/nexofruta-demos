@@ -1,7 +1,58 @@
-<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>La partida · NexoFruta</title><link rel="stylesheet" href="assets/estudio.css"><script src="assets/estudio.js" defer></script></head><body class="partida"><a class="skip" href="#principal">Saltar al ejemplo</a><header class="top"><a class="word" href="index.html">Nexo<span>Fruta</span></a><span>Entre almacenes</span></header><link rel="stylesheet" href="assets/concept-switch.css">
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="NexoFruta pone en contacto a almacenes que ofrecen fruta y a quienes la buscan. Las empresas deciden si hacen el trato.">
+  <title>NexoFruta · Entre almacenes</title>
+  <link rel="stylesheet" href="assets/home.css">
+  <script defer src="assets/home.js"></script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header class="mast"><span class="brand"><i aria-hidden="true"></i>Nexo<em>Fruta</em></span>
+    <a class="access" data-home-cta href="#escenas">Ver el ejemplo <span aria-hidden="true">↗</span></a>
+  </header>
+  <link rel="stylesheet" href="assets/concept-switch.css">
 <nav class="nx-concepts" aria-label="Comparar propuestas">
   <span>Comparar propuestas</span>
-  <a href="index.html" aria-current="page">La partida</a>
+  <a href="index.html" aria-current="page">Original</a>
+  <a href="la-partida.html">La partida</a>
   <a href="ultima-carga.html">El encargo</a>
   <a href="ronda.html">El buzón</a>
-</nav><main id="principal"><div class="spread"><section class="cover"><div class="kicker">La partida</div><h1>Fruta lista para cargar.</h1><p>Tienes mandarinas que no entran en tu pedido. Nexo busca otro almacén al que le puedan servir, sin publicar tu partida.</p><button data-show="oferta">Ofrecer mi partida</button><section class="result" id="oferta" tabindex="-1"><h2>¿Qué tienes preparado?</h2><label>Partida de ejemplo<select id="lote"><option>Clemenules en palé</option><option>Naranjas Navel en cajas</option></select></label><button data-show="permiso">Ver a quién se lo propondría Nexo</button></section><section class="result" id="permiso" tabindex="-1"><h2>Hay un comprador interesado en alternativas.</h2><p>Nexo le enseñaría «<strong data-value="lote">Clemenules en palé</strong>» sin decir de qué almacén viene. ¿Le dejamos ver la partida?</p><button data-show="presentada">Autorizar la presentación</button> <button class="quiet" data-reset>Ahora no</button></section><section class="result" id="presentada" tabindex="-1"><h2>La otra empresa decide.</h2><p>Has autorizado que Nexo presente la fruta. Hasta que el comprador también acepte, no se comparten contactos ni se reserva el lote.</p><button class="quiet" data-reset>Volver a empezar</button></section></section><figure><img src="assets/clementinas.jpg" alt="Detalle de la piel de varias clementinas" width="1200" height="900"><figcaption>Del almacén vendedor al comprador, en privado.</figcaption></figure></div></main><footer><span>Ejemplo ficticio · Sin envíos ni cobros</span><details><summary>Fotografía</summary><a href="https://commons.wikimedia.org/wiki/File:Clementines_2006_tap.jpg">Clementines · Trevor Parker</a>, redimensionada, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA</a>.</details></footer></body></html>
+  <details><summary>Versiones anteriores</summary><a href="archivo-ultima-carga.html">Última carga</a> · <a href="archivo-ronda.html">Ronda de campaña</a></details>
+</nav>
+  <main id="contenido" tabindex="-1">
+    <header class="intro"><h1>Nexo conecta <em>dos almacenes.</em></h1>
+      <p>NexoFruta pone en contacto a quien tiene fruta lista para cargar con quien la busca.</p>
+    </header>
+    <section aria-label="Ejemplo ficticio con un palé de mandarinas" class="story">
+      <div class="folio"><span>Ejemplo ficticio</span> <span aria-hidden="true">/</span> Entre almacenes</div>
+      <div id="escenas" aria-live="polite" aria-atomic="true">
+        <article class="scene" id="lote" data-name="El lote">
+          <figure><svg viewBox="0 0 640 230" aria-hidden="true" focusable="false"><use href="assets/home-muelle.svg#lote"/></svg>
+            <figcaption><strong>Vendedor</strong><span>ofrece el lote a <b aria-hidden="true">→</b></span><strong>Nexo</strong></figcaption>
+          </figure>
+          <div class="caption"><h2>Un palé de mandarinas.</h2><p>En el almacén, las cajas ya están preparadas. El vendedor avisa a NexoFruta de que tiene el palé disponible.</p></div>
+        </article>
+        <article class="scene" id="contacto" data-name="El contacto">
+          <figure><svg viewBox="0 0 640 230" aria-hidden="true" focusable="false"><use href="assets/home-muelle.svg#contacto"/></svg>
+            <figcaption><strong>Nexo</strong><span>presenta el lote al <b aria-hidden="true">→</b></span><strong>Comprador</strong></figcaption>
+          </figure>
+          <div class="caption"><h2>Nexo presenta el lote.</h2><p>NexoFruta presenta el lote a un almacén que busca mandarinas y le pregunta si le interesa.</p></div>
+        </article>
+        <article class="scene" id="acuerdo" data-name="El acuerdo">
+          <figure><svg viewBox="0 0 640 230" aria-hidden="true" focusable="false"><use href="assets/home-muelle.svg#acuerdo"/></svg>
+            <figcaption><strong>Vendedor</strong><span>acuerda la recogida con el <b aria-hidden="true">→</b></span><strong>Comprador</strong></figcaption>
+          </figure>
+          <div class="caption"><h2>La fruta, lista para cargar.</h2><p>Ambas empresas deciden si les encaja. En este ejemplo, las dos dicen que sí y acuerdan cuándo recoger el palé.</p></div>
+        </article>
+      </div>
+      <div class="controls" role="group" aria-label="Navegar por el ejemplo" hidden>
+        <button type="button" class="arrow" data-prev aria-label="Escena anterior" aria-controls="escenas">←</button>
+        <div class="steps"></div>
+        <button type="button" class="arrow" data-next aria-label="Escena siguiente" aria-controls="escenas">→</button>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
