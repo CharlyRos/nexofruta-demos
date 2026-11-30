@@ -1,46 +1,7 @@
-<!doctype html>
-<html lang="es">
-<head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Última carga · NexoFruta</title>
-  <meta name="description" content="Una solicitud urgente de mandarinas, desde la hora límite hasta la recogida. Simulación de NexoFruta en La Plana.">
-  <link rel="stylesheet" href="assets/ultima-carga.css">
-  <script defer src="assets/ultima-carga.js"></script>
-</head>
-<body class="uc">
-<a class="uc-skip" href="#uc-main">Saltar a la solicitud</a>
-<header class="uc-head"><span class="uc-brand"><i aria-hidden="true"></i>NexoFruta</span><span class="uc-mono">Mesa de expedición</span></header>
-<link rel="stylesheet" href="assets/concept-switch.css">
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>El encargo · NexoFruta</title><link rel="stylesheet" href="assets/estudio.css"><script src="assets/estudio.js" defer></script></head><body class="encargo"><a class="skip" href="#principal">Saltar al ejemplo</a><header class="top"><a class="word" href="index.html">Nexo<span>Fruta</span></a><span>Entre almacenes</span></header><link rel="stylesheet" href="assets/concept-switch.css">
 <nav class="nx-concepts" aria-label="Comparar propuestas">
   <span>Comparar propuestas</span>
-  <a href="index.html">Original</a>
-  <a href="ultima-carga.html" aria-current="page">Última carga</a>
-  <a href="ronda.html">Ronda de campaña</a>
-</nav>
-
-<main id="uc-main" tabindex="-1" data-ultima>
-  <div class="uc-title"><div><p class="uc-kicker">La Plana <span aria-hidden="true"> / </span> Turno de tarde</p><h1>Última carga<span>.</span></h1></div><p>A un almacén de Burriana le falta un palé de mandarinas para cerrar el camión. Nexo busca una opción antes del corte.</p></div>
-  <div class="uc-desk">
-    <aside class="uc-ticket" aria-label="Parte de carga ficticio">
-      <div class="uc-ticketline uc-mono"><span>Parte ficticio</span><span>UC–014</span></div>
-      <div class="uc-clock"><span class="uc-clocklabel">Hora límite de respuesta</span><strong data-cutoff>16:00</strong><span class="uc-mono">Hora local · hoy</span></div>
-      <dl class="uc-spec"><div><dt>Destino</dt><dd>Burriana</dd></div><div><dt>Carga</dt><dd>1 palé · mandarinas</dd></div><div><dt>Recogida</dt><dd data-window>16:30–17:00</dd></div></dl>
-      <div class="uc-ticketline uc-stub"><span class="uc-barcode" aria-hidden="true"></span><span class="uc-mono">Ejemplar ficticio</span></div>
-    </aside>
-    <section class="uc-sheet" aria-label="Resolver la solicitud urgente">
-      <div class="uc-sheetline"><span class="uc-kicker" data-stage-label>01 / 04 · Solicitud</span><span class="uc-role" data-role>Comprador</span></div>
-      <section data-stage="request">
-        <h2 tabindex="-1">¿Qué margen tienes?</h2><p>Marca hasta cuándo puedes esperar y cuándo puede pasar tu camión.</p>
-        <div class="uc-fields"><label>Respuesta antes de<select data-choice="cutoff"><option>16:00</option><option>15:30</option></select></label><label>Franja de recogida<select data-choice="window"><option>16:30–17:00</option><option>17:00–17:30</option></select></label><label>Variedad de mandarina<select data-choice="variety"><option value="flex">Clemenules u otra clementina</option><option value="strict">Solo Clemenules</option></select></label></div>
-        <div class="uc-actions" data-controls hidden><button type="button" data-action="present">Ver la opción de Nexo <span aria-hidden="true">→</span></button></div>
-      </section>
-      <section data-stage="buyer" hidden><h2 tabindex="-1">Nexo tiene una opción.</h2><p>Un almacén de Nules podría preparar este palé dentro de tu franja. ¿Quieres que Nexo le consulte?</p><div class="uc-offer"><small>Propuesta de Nexo · ficticia</small><strong data-offer></strong><span data-offer-time></span></div><p class="uc-fine">Solo verá las condiciones del parte, no tu nombre ni tu teléfono.</p><div class="uc-actions"><button type="button" data-action="buyer-yes">Sí, consultar al vendedor</button><button type="button" class="uc-secondary" data-action="buyer-no">No me encaja</button></div></section>
-      <section data-stage="seller" hidden><h2 tabindex="-1">¿Puedes preparar el palé?</h2><p>Ahora decides como vendedor de Nules. El comprador acepta la opción; Nexo necesita tu permiso para poneros en contacto.</p><div class="uc-offer"><small>Solicitud del comprador · Burriana</small><strong data-seller-lot></strong><span data-seller-time></span></div><div class="uc-actions"><button type="button" data-action="seller-yes">Sí, aceptar el contacto</button><button type="button" class="uc-secondary" data-action="seller-no">No puedo servirlo</button></div></section>
-      <section data-stage="outcome" hidden><h2 tabindex="-1" data-result></h2><p data-explanation></p><div class="uc-offer"><small>Tarifa del comprador · simulada</small><strong data-fee></strong><span data-trigger></span></div><div class="uc-actions"><button type="button" data-action="fulfil" hidden>Simular recogida realizada</button><button type="button" class="uc-secondary" data-action="reset">Empezar de nuevo</button></div></section>
-      <noscript><p><strong>Cómo sigue el ejemplo:</strong> Nexo presenta un palé de Nules al comprador. Si le encaja, consulta al vendedor. Solo con ambos permisos compartiría el contacto; si alguien declina, se cierra sin coste. Activa JavaScript para probar las decisiones.</p></noscript>
-      <p class="uc-demo"><b>Simulación.</b> Sin stock real, envíos ni cobros.</p>
-    </section>
-  </div>
-  <footer class="uc-notes"><div><h3>La tarifa propuesta</h3><p>El comprador pagaría <b>18 € por solicitud urgente resuelta</b>, solo al realizarse la recogida. El vendedor no paga. No es el precio de la fruta.</p></div><div><h3>Por probar en La Plana</h3><p>¿Aceptar otra clementina, en vez de exigir Clemenules, ayuda a completar el último camión de Burriana antes del cierre del muelle?</p></div></footer>
-</main>
-</body></html>
+  <a href="index.html">La partida</a>
+  <a href="ultima-carga.html" aria-current="page">El encargo</a>
+  <a href="ronda.html">El buzón</a>
+</nav><main id="principal"><section class="order"><div class="kicker">El encargo</div><h1>¿Qué fruta te falta?</h1><p>Cuéntaselo a Nexo. No hace falta llamar almacén por almacén.</p><form id="buscar"><label>Busco<select id="fruta"><option>Mandarinas</option><option>Naranjas</option><option>Limones</option></select></label><label>Para recoger<select id="cuando"><option>Esta tarde</option><option>Mañana</option><option>Esta semana</option></select></label><button>Ver una opción</button></form><section class="result" id="opcion" tabindex="-1"><div class="kicker">Nexo te propone</div><h2 data-option>Mandarinas Oronules en palé</h2><p>Recogida: <strong data-value="cuando">esta tarde</strong>. El vendedor tiene la partida preparada. ¿Quieres que Nexo le consulte?</p><button data-show="consulta">Sí, me interesa</button> <button class="quiet" data-reset>Cambiar mi encargo</button></section><section class="result" id="consulta" tabindex="-1"><h2>Falta el sí del vendedor.</h2><p>En una operación real, Nexo pediría su permiso antes de presentaros. Esto no es una compra.</p><button data-reset>Probar otro encargo</button></section></section></main><footer><span>Ejemplo ficticio · Sin envíos ni cobros</span></footer></body></html>

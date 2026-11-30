@@ -1,57 +1,7 @@
-<!doctype html>
-<html lang="es">
-<head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ronda de campaña · NexoFruta</title>
-  <meta name="description" content="Un cuaderno semanal para que Nexo presente en privado a dos almacenes por invitación. Ejemplo ficticio e interactivo.">
-  <link rel="stylesheet" href="assets/ronda.css"><script src="assets/ronda.js" defer></script>
-</head>
-<body class="ronda">
-<a class="r-skip" href="#contenido">Saltar al cuaderno</a>
-<header class="r-mast"><span class="r-brand">Nexo<i>Fruta</i></span><span class="r-kicker">Cuadernos de campaña <b aria-hidden="true">/</b> Nº B</span></header>
-<link rel="stylesheet" href="assets/concept-switch.css">
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>El buzón · NexoFruta</title><link rel="stylesheet" href="assets/estudio.css"><script src="assets/estudio.js" defer></script></head><body class="buzon"><a class="skip" href="#principal">Saltar al ejemplo</a><header class="top"><a class="word" href="index.html">Nexo<span>Fruta</span></a><span>Entre almacenes</span></header><link rel="stylesheet" href="assets/concept-switch.css">
 <nav class="nx-concepts" aria-label="Comparar propuestas">
   <span>Comparar propuestas</span>
-  <a href="index.html">Original</a>
-  <a href="ultima-carga.html">Última carga</a>
-  <a href="ronda.html" aria-current="page">Ronda de campaña</a>
-</nav>
-
-<main id="contenido" tabindex="-1" class="r-main">
-  <section class="r-cover" aria-labelledby="r-title">
-    <div><p class="r-eyebrow"><span class="r-dot"></span> Edición de otoño · Grupo por invitación</p><h1 id="r-title">Ronda de <em>campaña.</em></h1>
-    <p class="r-lead">Marca cuándo podrías ofrecer fruta o cuándo te hará falta. Nexo busca a quién presentarte, sin abrir tu inventario a los demás almacenes.</p></div>
-    <img class="r-print" src="assets/ronda-sello.svg" alt="" width="310" height="170">
-  </section>
-  <section id="ronda-plan" class="r-sheet" aria-labelledby="r-plan-title">
-    <div class="r-binding"><span>Folio <b id="r-folio">01</b></span><span>Ensayo ficticio · Octubre 2026</span></div>
-    <div class="r-spread">
-      <div class="r-planner">
-        <p class="r-eyebrow">01 / Tu almacén · La Ribera Alta</p>
-        <h2 id="r-plan-title">Tu semana de cítricos</h2>
-        <p class="r-date">Semana del <strong id="r-range">12–16 oct.</strong></p>
-        <form id="r-form" hidden>
-          <fieldset class="r-days"><legend>Elige un día</legend><div class="r-daygrid">
-            <input id="r-dia-0" type="radio" name="dia" value="0"><label for="r-dia-0"><span>Lun<span class="r-sr">es</span></span><b>12</b></label>
-            <input id="r-dia-1" type="radio" name="dia" value="1" checked><label for="r-dia-1"><span>Mar<span class="r-sr">tes</span></span><b>13</b></label>
-            <input id="r-dia-2" type="radio" name="dia" value="2"><label for="r-dia-2"><span>Mié<span class="r-sr">rcoles</span></span><b>14</b></label>
-            <input id="r-dia-3" type="radio" name="dia" value="3"><label for="r-dia-3"><span>Jue<span class="r-sr">ves</span></span><b>15</b></label>
-            <input id="r-dia-4" type="radio" name="dia" value="4"><label for="r-dia-4"><span>Vie<span class="r-sr">rnes</span></span><b>16</b></label>
-          </div></fieldset>
-          <fieldset class="r-line"><legend>Turno</legend><div class="r-choices"><input id="r-manana" type="radio" name="turno" value="mañana" checked><label for="r-manana">Mañana</label><input id="r-tarde" type="radio" name="turno" value="tarde"><label for="r-tarde">Tarde</label></div></fieldset>
-          <fieldset class="r-line"><legend>Previsión</legend><div class="r-choices"><input id="r-necesito" type="radio" name="modo" value="need" checked><label for="r-necesito">Necesitaré fruta</label><input id="r-ofrezco" type="radio" name="modo" value="offer"><label for="r-ofrezco">Podré ofrecerla</label></div></fieldset>
-          <button type="submit" id="r-generar" class="r-primary">Preparar nota con Nexo <span aria-hidden="true">→</span></button>
-        </form>
-        <noscript><p>Sin JavaScript: en este ejemplo eliges el martes 13 por la mañana porque prevés necesitar cítricos. Nexo prepara la nota privada que se describe al lado. Para probar otras fechas y decisiones, activa JavaScript.</p></noscript>
-      </div>
-      <section class="r-letter" id="r-letter" aria-labelledby="r-letter-title" data-state="empty">
-        <div class="r-letterhead"><span class="r-eyebrow">02 / Correspondencia</span><span class="r-seal">Privada</span></div>
-        <h2 id="r-letter-title" tabindex="-1">La nota de Nexo</h2>
-        <div class="r-letterbody" id="r-letterbody"><p class="r-hand">A un solo almacén, no a todo el grupo.</p><p>Nexo cruzaría tu previsión con la de un almacén invitado de la Ribera Baixa. Si los turnos encajan, aquí podrás revisar la nota que vería la otra parte.</p><p class="r-footnote">Antes del doble sí: solo comarca, fruta, día y turno. Después: nombres y personas de contacto. Nunca se muestra el inventario.</p></div>
-        <div class="r-actions" id="r-actions"></div>
-      </section>
-    </div>
-  </section>
-  <aside class="r-pass" aria-labelledby="r-pass-title"><div><p class="r-eyebrow">Condiciones del ensayo</p><h2 id="r-pass-title">Un pase por empresa.</h2></div><p><strong>120 € por campaña de otoño</strong>, como hipótesis de piloto. Se activaría con la primera presentación aceptada por ambas empresas. Sin doble sí, no se cobra; después, las rondas quedan incluidas. Ni comisión ni tarifa por kilo.</p></aside>
-  <footer class="r-footer"><span>NexoFruta / Cuaderno B</span><span>Simulación local: no guarda datos ni contacta con nadie. No representa rutas ni precios de mercado.</span></footer>
-</main></body></html>
+  <a href="index.html">La partida</a>
+  <a href="ultima-carga.html">El encargo</a>
+  <a href="ronda.html" aria-current="page">El buzón</a>
+</nav><main id="principal"><section class="mail"><aside><strong>Correo de Nexo</strong><p>Solo para tu almacén</p></aside><div class="letter"><div class="kicker">De NexoFruta · Para compras</div><h1>Una propuesta para tu almacén.</h1><p>«Buscabas Clemenules para mañana. Un almacén tiene Oronules listas para cargar. ¿Te serviría esta otra variedad?»</p><p class="signature">Nexo</p><button data-show="acepto">Me interesa</button> <button class="quiet" data-show="pregunta">Preguntar por el lote</button> <button class="quiet" data-show="paso">No me encaja</button><section class="result" id="pregunta" tabindex="-1"><h2>¿Qué quieres aclarar?</h2><label>Pregunta al vendedor<select id="duda"><option>¿En qué envase está preparada?</option><option>¿Hay margen con la recogida?</option></select></label><button data-show="respuesta">Ver respuesta de ejemplo</button></section><section class="result" id="respuesta" tabindex="-1"><h2>Respuesta a través de Nexo</h2><p data-reply>Está en cajas sobre palé.</p><button data-show="acepto">Pedir la presentación</button> <button class="quiet" data-show="paso">Declinar</button></section><section class="result" id="acepto" tabindex="-1"><h2>Ahora decide el vendedor.</h2><p>Tu interés no cierra el trato. Prueba qué ocurre si la otra empresa da permiso.</p><button data-show="contacto">Simular el sí del vendedor</button></section><section class="result" id="contacto" tabindex="-1"><h2>Ya podéis hablar.</h2><p>Con los dos permisos, Nexo presentaría a las personas responsables. Precio, recogida y cantidad siguen por acordar.</p><button class="quiet" data-reset>Volver al mensaje</button></section><section class="result" id="paso" tabindex="-1"><h2>Propuesta cerrada.</h2><p>Nexo no comparte los contactos ni reserva la fruta.</p><button class="quiet" data-reset>Volver al mensaje</button></section></div></section></main><footer><span>Ejemplo ficticio · Sin envíos ni cobros</span></footer></body></html>
