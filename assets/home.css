@@ -57,4 +57,12 @@ figcaption b { font-style: normal; }
   .steps button { padding-inline: clamp(.35rem, 1.8vw, .75rem); font-size: .87rem; }
   figcaption { font-size: .84rem; }
 }
-/* Scene changes are instantaneous, including with reduced motion enabled. */
+.folio{flex-wrap:wrap}.folio [data-play]{font:inherit;letter-spacing:normal;color:var(--ink);background:transparent;border:1px solid var(--rule);border-radius:1.5rem;padding:.45rem 1rem;cursor:pointer;min-height:44px}.caption strong{color:var(--ink)}
+@media (prefers-reduced-motion:no-preference){
+ #lote:not([hidden]) .moving-object{animation:aviso 1.65s ease-in-out both}
+ #contacto:not([hidden]) .moving-object{animation:consulta 1.65s ease-in-out both}
+ #acuerdo:not([hidden]) .moving-object{animation:recogida 1.85s ease-in-out both}
+ @keyframes aviso{0%{transform:translate(-205px,28px);opacity:0}20%{opacity:1}55%{transform:translate(-90px,-13px)}100%{transform:translate(0,0)}}
+ @keyframes consulta{from{transform:translate(-202px,13px)}55%{transform:translate(-90px,-18px)}to{transform:translate(0,0)}}
+ @keyframes recogida{from{transform:translate(-60px,0)}to{transform:translate(62px,0)}}
+}

@@ -45,16 +45,16 @@
     <g id="send" fill="none" stroke="#8f4928" stroke-width="3" stroke-linecap="round"><path d="M0 0q68-42 130-14" stroke-dasharray="3 7"/><path d="m124-23 10 11-15 1"/></g>
   </defs>
   <g id="lote"><use href="#land"/><use href="#seller" transform="translate(94 78)"/><use href="#coord" transform="translate(529 78) scale(-1 1)"/>
-    <use href="#send" transform="translate(241 87)"/><use href="#note" transform="translate(400 83) rotate(9)"/>
+    <use href="#send" transform="translate(241 87)"/>
     <use href="#pallet" transform="translate(142 158) scale(1.02)"/>
   </g>
   <g id="contacto"><use href="#land"/><use href="#coord" transform="translate(111 78)"/><use href="#buyer" transform="translate(532 78) scale(-1 1)"/>
-    <use href="#note" transform="translate(197 119) rotate(12)"/><use href="#send" transform="translate(249 100)"/>
+    <use href="#send" transform="translate(249 100)"/>
     <path d="M404 62h44q6 0 6 6v26q0 6-6 6h-13l-12 12 1-12h-20q-6 0-6-6V68q0-6 6-6z" fill="#fff7de" stroke="#476344" stroke-width="2"/><use href="#mandarin" transform="translate(426 82) scale(.86)"/>
   </g>
   <g id="acuerdo"><use href="#land"/><use href="#seller" transform="translate(115 78)"/><use href="#buyer" transform="translate(523 78) scale(-1 1)"/>
     <path d="M200 135q51-53 120-49 61 3 116 49" fill="none" stroke="#587156" stroke-width="3" stroke-dasharray="3 7"/>
     <circle cx="320" cy="84" r="22" fill="#456749"/><path d="m308 84 9 9 16-20" fill="none" stroke="#ffedbb" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-    <use href="#pallet" transform="translate(251 145) scale(1.25)"/>
+
   </g>
 </svg>
