@@ -1,0 +1,60 @@
+/* An illustrated public story, separate from the private workspace. */
+:root {
+  --paper: #faf6ea;
+  --ink: #203f32;
+  --muted: #4a5d4e;
+  --rust: #914522;
+  --rule: #b7b9a2;
+  --gutter: clamp(1rem, 5%, 6rem);
+  font: 100%/1.5 "Avenir Next", "Segoe UI", sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body, main, .story { width: 100%; max-width: none; min-width: 0; margin: 0; }
+h1, h2, p, figure { margin: 0; }
+[hidden] { display: none !important; }
+:focus-visible { outline: 3px solid var(--rust); outline-offset: 3px; }
+.skip { position: absolute; transform: translateY(-130%); background: var(--paper); color: var(--ink); padding: .6rem; }
+.skip:focus { transform: none; }
+.mast { margin-inline: var(--gutter); min-height: 4.5rem; border-bottom: 1px solid var(--ink); display: flex; justify-content: space-between; align-items: center; gap: .75rem; }
+.brand { display: inline-flex; align-items: center; font: bold clamp(1.45rem, 2.4vw, 2rem)/1 Georgia, serif; letter-spacing: -.065em; }
+.brand i { position: relative; width: .75em; height: .64em; border-radius: 48% 52% 54% 46%; background: #e58b48; border: 1px solid var(--ink); margin-right: .25em; transform: rotate(-8deg); }
+.brand i::before { content: ''; position: absolute; width: 52%; height: 45%; right: 3%; top: -40%; background: var(--ink); border-radius: 100% 0; }
+.access { display: inline-flex; align-items: center; gap: .65rem; min-height: 44px; padding: .55rem .95rem; color: var(--paper); background: var(--ink); font-size: .9rem; font-weight: 650; text-decoration: none; }
+.access:hover { background: #345b44; }
+main { padding: 0 var(--gutter) clamp(2rem, 5vw, 5rem); }
+.intro { padding-block: clamp(2rem, 4.6vw, 5.5rem) clamp(1.6rem, 3.6vw, 4.5rem); display: grid; grid-template-columns: 1.65fr 1fr; align-items: end; gap: 5%; }
+h1, h2 { font-family: Georgia, "Times New Roman", serif; font-weight: 400; line-height: 1.03; letter-spacing: -.055em; text-wrap: balance; }
+h1 { font-size: clamp(2.75rem, 5.5vw, 6.7rem); }
+h1 em { color: var(--rust); }
+.intro p, .caption p { font-size: clamp(1rem, 1.3vw, 1.35rem); color: var(--muted); line-height: 1.5; max-width: 40ch; text-wrap: pretty; }
+.story { border-top: 1px solid var(--ink); }
+.folio { display: flex; gap: .65em; align-items: baseline; padding-block: .9rem; font-size: .78rem; letter-spacing: .065em; font-weight: 650; }
+.folio span:first-child { color: var(--rust); text-transform: uppercase; }
+.scene { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr); align-items: center; gap: 5%; }
+.scene:not([hidden]) ~ .scene:not([hidden]) { margin-top: 2rem; }
+.scene svg { width: 100%; height: auto; max-width: none; min-width: 0; display: block; }
+figure { background: #f0e5c9; }
+figcaption { display: grid; grid-template-columns: 1fr 1.4fr 1fr; align-items: center; padding: .7rem .4rem; text-align: center; font-size: clamp(.85rem, 1.25vw, 1.25rem); color: var(--ink); }
+figcaption span { font: italic 1em/1.2 Georgia, serif; }
+figcaption b { font-style: normal; }
+.caption h2 { font-size: clamp(2rem, 3.8vw, 4.75rem); margin-bottom: .35em; }
+.controls, .steps { display: flex; justify-content: center; align-items: center; }
+.controls { gap: .65rem; padding-top: 1.2rem; width: 62.26%; }
+.controls button { color: var(--ink); background: transparent; border: 0; min-height: 44px; font: inherit; cursor: pointer; }
+.controls .arrow { min-width: 44px; font-size: 1.45rem; line-height: 1; }
+.steps button { padding: .45rem .8rem; font-size: .92rem; border-bottom: 2px solid var(--rule); }
+.steps [aria-current] { border-color: var(--rust); font-weight: 700; color: var(--rust); }
+.controls button:hover:not([aria-disabled="true"]) { background: #eee8d7; }
+.controls [aria-disabled="true"] { color: #788073; cursor: default; }
+@media (max-width: 44rem) {
+  .mast { min-height: 4rem; }
+  .intro, .scene { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
+  .intro h1 { max-width: 15ch; }
+  .caption h2 { margin-bottom: .22em; }
+  .controls { width: 100%; gap: .15rem; justify-content: space-between; padding-top: .75rem; }
+  .steps button { padding-inline: clamp(.35rem, 1.8vw, .75rem); font-size: .87rem; }
+  figcaption { font-size: .84rem; }
+}
+/* Scene changes are instantaneous, including with reduced motion enabled. */
